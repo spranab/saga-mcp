@@ -739,6 +739,32 @@ Part of a set of agent infrastructure built by one person, meant to be used toge
 - [tier](https://github.com/yantrikos/tier) — adapts a tool list to the model behind it, so small
   models still pick the right one.
 
+### Also from the same build
+
+A few more from the broader portfolio, outside the MCP-action-server category above:
+
+- [yantrikdb-server](https://github.com/yantrikos/yantrikdb-server) — the self-hosted Rust
+  database behind YantrikDB's memory tools: consolidation, contradiction detection, and temporal
+  decay, as a library, MCP server, or HTTP cluster.
+- [yantrikdb](https://github.com/yantrikos/yantrikdb) — the embeddable Rust engine (with Python
+  bindings) that powers yantrikdb-server, with HNSW recall and a built-in knowledge graph.
+- [yantrikdb-hermes-plugin](https://github.com/yantrikos/yantrikdb-hermes-plugin) — a YantrikDB
+  memory provider for NousResearch/hermes-agent, with self-tuning ranking and contradiction
+  tracking.
+- [yantrikdb-client](https://github.com/yantrikos/yantrikdb-client) — the Python client SDK for
+  YantrikDB: typed recall with retrieval reasons and pluggable embedders.
+- [langchain-yantrikdb](https://github.com/yantrikos/langchain-yantrikdb) — YantrikDB wired into
+  LangChain as a VectorStore and ChatMessageHistory.
+- [yantrik-memory](https://github.com/yantrikos/yantrik-memory) — a framework-agnostic
+  persistent-memory layer for agents, built on YantrikDB, with evolving personality traits and a
+  knowledge graph.
+- [openclaw-memory-yantrikdb](https://github.com/yantrikos/openclaw-memory-yantrikdb) — an
+  OpenClaw memory-slot plugin backed by YantrikDB.
+- [chronicler](https://github.com/yantrikos/chronicler) — a self-hosted AI roleplay client whose
+  memory survives long campaigns, with native MCP tool support.
+- [contextcache](https://github.com/spranab/contextcache) — caches a tool-heavy LLM request's
+  schema prefill to disk so it's reused across sessions instead of recomputed each time.
+
 ## License
 
 MIT
