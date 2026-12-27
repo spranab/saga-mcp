@@ -4,6 +4,8 @@
 [![npm downloads](https://img.shields.io/npm/dm/saga-mcp)](https://www.npmjs.com/package/saga-mcp)
 [![license](https://img.shields.io/npm/l/saga-mcp)](https://github.com/spranab/saga-mcp/blob/master/LICENSE)
 [![IdeaCred](https://ideacred.com/api/badge/spranab/saga-mcp)](https://ideacred.com/profile/spranab)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spranab-saga-mcp-a4d868f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spranab-saga-mcp-a4d868f5)
+
 
 Your coding agent loses the plan between sessions. You come back tomorrow and it has no idea which
 of the five things you agreed on are done, which one is blocked on which, or why you rejected the
